@@ -1,0 +1,138 @@
+[
+  {
+    "id": "couple-sangeet-dancing",
+    "type": "image",
+    "method": "generate",
+    "filename": "couple-sangeet-dancing.jpg",
+    "ratio": "2:3",
+    "description": "A couple dancing at a sangeet ceremony. The bride in a shimmering lehenga, the groom in a sherwani. Warm golden stage lighting, motion blur suggesting movement. Joyful expressions, other guests blurred in background. Rich warm tones, cinematic color grading."
+  },
+  {
+    "id": "couple-sunset-embrace",
+    "type": "image",
+    "method": "generate",
+    "filename": "couple-sunset-embrace.jpg",
+    "ratio": "3:2",
+    "description": "A couple embracing at golden hour sunset. The bride in a flowing gown, the groom in a tailored suit. Backlit by warm amber sunlight, lens flare, romantic silhouette quality. Soft focus background with palm trees or garden. Dreamy, emotional, warm color grading with golden highlights."
+  },
+  {
+    "id": "baraat-procession",
+    "type": "image",
+    "method": "generate",
+    "filename": "baraat-procession.jpg",
+    "ratio": "4:3",
+    "description": "A vibrant baraat procession scene. The groom on a decorated horse or walking with family, surrounded by dancing guests. Confetti in the air, dhol players, festive energy. Warm lighting, rich colors, dynamic composition with movement. Cinematic documentary style."
+  },
+  {
+    "id": "couple-mandap-ceremony",
+    "type": "image",
+    "method": "generate",
+    "filename": "couple-mandap-ceremony.jpg",
+    "ratio": "2:3",
+    "description": "An intimate wedding ceremony moment at a decorated mandap. The couple during a ritual, hands joined, garlands being exchanged. Soft warm lighting from diyas/candles, floral decorations in background. Emotional, tender, warm color grading."
+  },
+  {
+    "id": "sangeet-stage-performance",
+    "type": "image",
+    "method": "generate",
+    "filename": "sangeet-stage-performance.jpg",
+    "ratio": "3:4",
+    "description": "A sangeet stage with vibrant lighting — purple, gold, and pink spotlights. A host with microphone center stage, dancers in coordinated outfits performing. Energy and movement visible. Dark background with dramatic stage lighting. Cinematic wide shot."
+  },
+  {
+    "id": "destination-wedding-beach",
+    "type": "image",
+    "method": "generate",
+    "filename": "destination-wedding-beach.jpg",
+    "ratio": "3:4",
+    "description": "A luxury beach wedding setup at sunset. Floral mandap or arch on white sand, ocean in background, golden hour lighting. Elegant chairs arranged for guests, flower petals on the aisle. Warm amber and turquoise tones, romantic and serene."
+  },
+  {
+    "id": "baraat-night-procession",
+    "type": "image",
+    "method": "generate",
+    "filename": "baraat-night-procession.jpg",
+    "ratio": "3:4",
+    "description": "A nighttime baraat procession with festive lighting. The groom on a decorated horse or vehicle, surrounded by dancing family members. Sparklers, colorful lights, confetti. High energy, dynamic movement, warm golden and multicolor lighting against dark night sky."
+  },
+  {
+    "id": "couple-interaction-stage",
+    "type": "image",
+    "method": "generate",
+    "filename": "couple-interaction-stage.jpg",
+    "ratio": "3:4",
+    "description": "A couple on stage during a wedding reception. The groom holding a microphone, both smiling and looking at each other. Warm spotlight lighting, elegant stage backdrop. Intimate and joyful moment. Warm color grading."
+  },
+  {
+    "id": "luxury-reception-ballroom",
+    "type": "image",
+    "method": "generate",
+    "filename": "luxury-reception-ballroom.jpg",
+    "ratio": "3:4",
+    "description": "A grand ballroom wedding reception. Crystal chandeliers, elegantly dressed guests seated at round tables with floral centerpieces. Stage with warm lighting in background. Opulent, luxurious atmosphere. Rich warm tones, golden lighting."
+  },
+  {
+    "id": "dance-floor-celebration",
+    "type": "image",
+    "method": "generate",
+    "filename": "dance-floor-celebration.jpg",
+    "ratio": "3:4",
+    "description": "A packed dance floor at a wedding reception. Guests dancing with raised hands, colorful stage lights (purple, gold, pink), confetti or streamers in the air. High energy, movement, joy. Dynamic composition with dramatic lighting."
+  },
+  {
+    "id": "family-engagement-moment",
+    "type": "image",
+    "method": "generate",
+    "filename": "family-engagement-moment.jpg",
+    "ratio": "3:4",
+    "description": "An emotional family moment at a wedding — parents blessing the couple, or siblings embracing. Warm, intimate lighting. Genuine expressions of love and happiness. Soft focus background, warm color grading."
+  },
+  {
+    "id": "crowd-energy-cheering",
+    "type": "image",
+    "method": "generate",
+    "filename": "crowd-energy-cheering.jpg",
+    "ratio": "3:4",
+    "description": "A large crowd of wedding guests cheering, clapping, and celebrating. Hands raised, faces lit by warm stage lighting. High energy, collective joy. Shot from stage perspective looking at audience. Dynamic and powerful."
+  },
+  {
+    "id": "destination-wedding-exotic",
+    "type": "image",
+    "method": "generate",
+    "filename": "destination-wedding-exotic.jpg",
+    "ratio": "3:4",
+    "description": "A stunning destination wedding venue on a cliffside overlooking the ocean. Breathtaking scenery, golden hour light, elegant floral decorations and mandap setup. Aspirational and luxurious. Warm golden light, turquoise water in background."
+  },
+  {
+    "id": "couple-portrait-editorial",
+    "type": "image",
+    "method": "generate",
+    "filename": "couple-portrait-editorial.jpg",
+    "ratio": "3:4",
+    "description": "An editorial-style portrait of an Indian wedding couple. Natural light, soft and flattering. The couple standing close, looking at camera with confident, happy expressions. Clean softly blurred garden background. High-fashion editorial quality, warm tones, sharp focus on faces."
+  },
+  {
+    "id": "wedding-detail-ring",
+    "type": "image",
+    "method": "generate",
+    "filename": "wedding-detail-ring.jpg",
+    "ratio": "3:2",
+    "description": "A close-up detail shot of wedding rings on a floral arrangement with rose petals. Soft natural light, shallow depth of field. Elegant and intimate. Warm color grading with golden tones."
+  },
+  {
+    "id": "hero-wedding-reel",
+    "type": "video",
+    "method": "generate",
+    "filename": "hero-wedding-reel.mp4",
+    "ratio": "16:9",
+    "description": "Cinematic footage of a luxury Indian wedding celebration. Scenes include: couple dancing at sangeet with warm golden lighting, baraat procession with festive energy and confetti, emotional couple moments at golden hour sunset, crowd cheering at reception, stage hosting with microphone and warm spotlight. Rich warm color grading with golden highlights, soft bokeh, slow-motion feel. Dark vignette at edges for cinematic framing."
+  },
+  {
+    "id": "showreel-montage",
+    "type": "video",
+    "method": "generate",
+    "filename": "showreel-montage.mp4",
+    "ratio": "16:9",
+    "description": "Cinematic montage of luxury wedding moments. Quick cuts between: couple's first dance, crowd cheering and clapping, emotional family moments, baraat dancing, reception speech, couple walking down aisle, confetti throw. Warm golden color grading throughout. Smooth transitions between scenes. Documentary-meets-cinematic style."
+  }
+]
